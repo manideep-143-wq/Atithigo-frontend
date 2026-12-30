@@ -30,7 +30,7 @@ export default function Home() {
   return (
     <div className="space-y-14">
       <section className="pt-4 sm:pt-10">
-        <h1 className="max-w-2xl text-4xl font-extrabold leading-tight sm:text-6xl">Cravings Meet Convenience.</h1>
+        <h1 className="text-4xl font-extrabold leading-tight sm:text-6xl">Cravings Meet Convenience.</h1>
         <p className="mt-4 max-w-xl text-lg text-ink-soft">AtithiGo brings Hyderabad's favourite kitchens to your door. Tell us what you feel like and order in a few taps.</p>
         <div className="mt-6 max-w-2xl"><SearchBar onSearch={(q) => navigate(`/restaurants?q=${encodeURIComponent(q)}`)} /></div>
         <Link to="/restaurants" className="btn-outline mt-4">Find nearby food</Link>
